@@ -1,0 +1,912 @@
+{
+"search_metadata":
+{
+"id":
+"68b6c02e5c4bf4f968fa24ee",
+"status":
+"Success",
+"json_endpoint":
+"https://serpapi.com/searches/15b77aa532c38451/68b6c02e5c4bf4f968fa24ee.json",
+"created_at":
+"2025-09-02 10:00:14 UTC",
+"processed_at":
+"2025-09-02 10:00:14 UTC",
+"google_events_url":
+"https://www.google.com/search?q=Events+in+cameroon&ibp=htl;events&hl=en&gl=us",
+"raw_html_file":
+"https://serpapi.com/searches/15b77aa532c38451/68b6c02e5c4bf4f968fa24ee.html",
+"total_time_taken":
+5.41
+},
+"search_parameters":
+{
+"q":
+"Events in cameroon",
+"engine":
+"google_events",
+"hl":
+"en",
+"gl":
+"us"
+},
+"search_information":
+{
+"events_results_state":
+"Results for exact spelling"
+},
+"events_results":
+[
+{
+"title":
+"Open National Tender N ° 021/Aono/Hgd/Cipm/2025 Of 05 August 2025 For The Supply Of Instruments And Consumables In Surgery To The General Hospital Of Douala (Hgd).",
+"date":
+{
+"start_date":
+"Sep 2",
+"when":
+"Aug 8 – Sep 3"
+},
+"address":
+[
+"Douala General Hospital., Hôpital général",
+"Douala, Cameroon"
+],
+"link":
+"https://www.medicaltenders.com/tender-detail/115186915-open-national-tender-n-021aonohgdcipm2025-of-05-august-2025-for-the-supply-of-instruments-and-consumables-in-surgery-to-the-general-hospital-of-douala-hgd",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=NvLgdogNCs8Mxx2612k_nuR3HWHHwvVZn5J00_5HU1Ku9fkcl7chIbet1PRjqn0qFzSPdLK09drmCzMG_RfBgcdCIb0B4kgW5JHQbpOA1dwRBNfxJG8",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x10610db0febab2c9:0x355a698b55706320?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIAxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x10610db0febab2c9%3A0x355a698b55706320&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"ticket_info":
+[
+{
+"source":
+"Medical Tenders",
+"link":
+"https://www.medicaltenders.com/tender-detail/115186915-open-national-tender-n-021aonohgdcipm2025-of-05-august-2025-for-the-supply-of-instruments-and-consumables-in-surgery-to-the-general-hospital-of-douala-hgd",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Douala General Hospital.",
+"rating":
+3.7,
+"reviews":
+221,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Douala+General+Hospital.&ludocid=3844501279068939040&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://www.google.com/maps/vt/data=NvLgdogNCs8Mxx2612k_nuR3HWHHwvVZn5J00_5HU1Ku9fkcl7chIbet1PRjqn0qFzSPdLK09drmCzMG_RfBgcdCIb0B4kgW5JHQbpOA1dwRBNfxJG8"
+},
+{
+"title":
+"Daytona Developers Club Tour '25, Yaounde",
+"date":
+{
+"start_date":
+"Sep 6",
+"when":
+"Sat, Sep 6, 9 AM – 1 PM"
+},
+"address":
+[
+"Ubuntu Creative T.A.F Hub",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://lu.ma/2kid018v",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=sOKzU-Gv695Ey6eFqu1cged78zjTUlMc2PtlcwF6Eu7H8U77gPc8xVQh01SoVi-Cli54fAML2jm4xF--t9eWb6jr09KU-VWic9VzwspfPKX2vke5b3c",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf8d78808495:0x838bf557faebebcd?sa=X&ved=2ahUKEwiq2_6sqLqPAxWQumMGHa1zAFIQ9eIBegQIAxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf8d78808495%3A0x838bf557faebebcd&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+yaounde&type=place"
+},
+"description":
+"An event where we talk about all things AI Engineering, Tooling and Open Source. Entrance: free with RSVP Coming Up... Relax, enjoy and meet some people.",
+"ticket_info":
+[
+{
+"source":
+"Luma",
+"link":
+"https://lu.ma/2kid018v",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Ubuntu Creative T.A.F Hub",
+"rating":
+4.5,
+"reviews":
+11,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Ubuntu+Creative+T.A.F+Hub&ludocid=9478939598952065997&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLoOR0cHoMFta7KiwvlVJGgdRgdOHZep13YfuVL8&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPuYayw_B2qdfyleoXDEtzJ1T1Hqxha6OOspnWYkcSJA&s=10"
+},
+
+{
+  "title": "OWASP Yaounde September 2025 Chapter Meeting",
+  "date": {
+    "start_date": "Sep 13",
+    "when": "Sat, Sep 13, 2 – 4 PM"
+  },
+  "address": [
+    "VGV7+79F Coworkrz.",
+    "Yaoundé, Cameroon"
+  ],
+  "link": "https://www.meetup.com/owasp-yaounde-chapter/events/310693307",
+  "event_location_map": {
+    "image": "https://www.google.com/maps/vt/data=tBh1tWiyMoWyWSRXe7ADkIBCK1d67WIqpBNX-hj8KD2J_m-YKSR3UQF3rIeSPBFUvl_-fyP0PU4vklaaXCxWz3zg6SKGUSNdCdPnos6E6TFl4B-pZns",
+    "link": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf403d8aed15:0xefd1aafec7f1d5c0?sa=X&ved=2ahUKEwiq2_6sqLqPAxWQumMGHa1zAFIQ9eIBegQIGxAA&hl=en&gl=us",
+    "serpapi_link": "https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf403d8aed15%3A0xefd1aafec7f1d5c0&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+yaounde&type=place"
+  },
+  "description": "[English] September 2025 OWASP Yaounde chapter meeting. Schedule: * Introduction and Chapter Updates * Guest Speaker: \"The Blind Spots in Your Code: Maki\"",
+  "ticket_info": [
+    {
+      "source": "Meetup",
+      "link": "https://www.meetup.com/owasp-yaounde-chapter/events/310693307",
+      "link_type": "more info"
+    }
+  ],
+  "venue": {
+    "name": "Coworkrz.",
+    "rating": 4.9,
+    "reviews": 62,
+    "link": "https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Coworkrz.&ludocid=17280781256450233792&ibp=gwp%3B0,7"
+  },
+  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwYnyZprJUurgb3PcqoTMKxpTWwYSCBUq-mwvqAoUDxd01y2XbKm43VEQ&s",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6a6J6B9GFQuZeN_MOPHHnu4A-XchMmh93h6Nm7VrW5jW6B6Qg6XQKxyEiyQ&s=10"
+},
+
+{
+"title":
+"Rentrée scolaire 2025/2026",
+"date":
+{
+"start_date":
+"Sep 8",
+"when":
+"Mon, Sep 8, 7 – 10 AM"
+},
+"address":
+[
+"VG6C+M3H Yaoundé Cameroun",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://allevents.in/yaounde/rentr%C3%A9e-scolaire-2025-2026/200028704736820",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=FE6SsxX3zSvQf1zHoGh8ph92QNbdatpBe1WJymqiOgiJaFppbw9zEKeOlMGFhPWr6MdKj9ZaLQFKtoNLITCpgWglCGLSgTuZ2zE6ni41VqNWRcPQjZI",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf003f862b41:0xc6e810a0f0041e0a?sa=X&ved=2ahUKEwiq2_6sqLqPAxWQumMGHa1zAFIQ9eIBegQIMxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf003f862b41%3A0xc6e810a0f0041e0a&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+yaounde&type=place"
+},
+"description":
+"Mon, 08 Sep, 2025 at 07:00 am to 10:00 am (WAT)",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/yaounde/rentr%C3%A9e-scolaire-2025-2026/200028704736820",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Yaoundé Cameroun",
+"rating":
+5,
+"reviews":
+2,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Yaound%C3%A9+Cameroun&ludocid=14332724097514216970&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuYZBpJ3R_bUi89htTsEE0hVA2eNYkGYN-UlddDOw&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjztV8yGYA9EMb8J4PH3WTrPUnPboD2TJeEpB_Zmzh1Q&s=10"
+},
+{
+"title":
+"Fine Line Talk Show PREMIERE WATCH PARTY",
+"date":
+{
+"start_date":
+"Oct 6",
+"when":
+"Mon, Oct 6, 12 AM GMT+1"
+},
+"address":
+[
+"5747+97Q Buea town",
+"Buea, Cameroon"
+],
+"link":
+"https://allevents.in/buea/fine-line-talk-show-premiere-watch-party/200028555966909",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=h9LR9johJo_s8DTIWVcFxj60qvvRTysmbm2nyrF16ufGJDKGEJk4UEBIBaI3aiFVjEmz5uDjfs7aFGKadAd9I9VhpnpRiW3GyWPmEGDeO8LRARkDq20",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x106133822134dc8f:0xdc122654f4b3d50c?sa=X&ved=2ahUKEwjh2t2UrbqPAxWdl2oFHetbLZsQ9eIBegQIAxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x106133822134dc8f%3A0xdc122654f4b3d50c&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+buea&type=place"
+},
+"description":
+"A talk show exploring the fine line between what we think we know and what's out there waiting to be understood.",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/org/mccoy-twap/26289556",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Buea town",
+"rating":
+4.3,
+"reviews":
+36,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Buea+town&ludocid=15857779384249472268&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU_GSX3tDrt_EGmd676pqUIJTRlZBl6KGAZVEvtvjEWo3rIAJsFWYCFfM&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYP7VQbSwaVhfpXFcqHesoyKosfsseIicDBgH8zWAvWRMuEkUPFNwWvYvsBQ&s=10"
+},
+
+{
+  "title": "ouverture du restaurant vintage",
+  "date": {
+    "start_date": "Oct 2",
+    "when": "Thu, Oct 2, 12 – 1 AM"
+  },
+  "address": [
+    "VG6C+M3H Yaoundé Cameroun",
+    "Yaoundé, Cameroon"
+  ],
+  "link": "https://allevents.in/yaounde/ouverture-du-restaurant-vintage/200028736021141",
+  "event_location_map": {
+    "image": "https://www.google.com/maps/vt/data=FE6SsxX3zSvQf1zHoGh8ph92QNbdatpBe1WJymqiOgiJaFppbw9zEKeOlMGFhPWr6MdKj9ZaLQFKtoNLITCpgWglCGLSgTuZ2zE6ni41VqNWRcPQjZI",
+    "link": "https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf003f862b41:0xc6e810a0f0041e0a?sa=X&ved=2ahUKEwiq2_6sqLqPAxWQumMGHa1zAFIQ9eIBegQIQxAA&hl=en&gl=us",
+    "serpapi_link": "https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf003f862b41%3A0xc6e810a0f0041e0a&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+yaounde&type=place"
+  },
+  "description": "À DZAL CHEZ NOUS où la tradition rencontre l'élégance !! Alliant saveurs africaines et ambiance raffinée. À DZAL CHEZ NOUS, le restaurant vintage et chic à l'Africaine qui vous transporte...",
+  "ticket_info": [
+    {
+      "source": "AllEvents",
+      "link": "https://allevents.in/yaounde/ouverture-du-restaurant-vintage/200028736021141",
+      "link_type": "more info"
+    }
+  ],
+  "venue": {
+    "name": "Yaoundé Cameroun",
+    "rating": 5,
+    "reviews": 2,
+    "link": "https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Yaound%C3%A9+Cameroun&ludocid=14332724097514216970&ibp=gwp%3B0,7"
+  },
+  "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAHh65LSTCmtPBUoiCFnEVdr6b8if8dHfUfFoqHg4FmC3sS83ShoKpxPU&s",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEEVycTEYvZHAM38WczTCI_5KJpGClroiCcy8wWbY9eA&s=10"
+},
+{
+"title":
+"DevFest Bamenda 2025",
+"date":
+{
+"start_date":
+"Nov 28",
+"when":
+"Fri, Nov 28, 7:30 AM – Sat, Nov 29, 5:00 PM"
+},
+"address":
+[
+"X525+43J EPIC EVENT CENTRE",
+"Bamenda, Cameroon"
+],
+"link":
+"https://gdg.community.dev/events/details/google-gdg-bamenda-presents-devfest-bamenda-2025-1/",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=_x3iYCYJnGCLRgVY2eW5M4MWHUSqz34THLklMroiPUnI9e_vzBsBfKXzDcU7woCd-ehdMDSejmxei_lKHbj_dlB-4DolS6uD5OAoXUg1gXa9MEf-56s",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x105f17717326b16f:0x7811791cf64054d8?sa=X&ved=2ahUKEwiE7cCcr7qPAxUGD7kGHWIRDyQQ9eIBegQIAxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x105f17717326b16f%3A0x7811791cf64054d8&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+Bamenda&type=place"
+},
+"description":
+"DevFest 2025 🥳 DevFest is GDG Bamenda’s biggest annual tech event, part of the global Google Developer Groups festival. It brings together developers, entrepreneurs, and tech enthusiasts to...",
+"ticket_info":
+[
+{
+"source":
+"Google Developer Groups",
+"link":
+"https://gdg.community.dev/events/details/google-gdg-bamenda-presents-devfest-bamenda-2025/",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"EPIC EVENT CENTRE",
+"rating":
+4.7,
+"reviews":
+3,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=EPIC+EVENT+CENTRE&ludocid=8651829524452889816&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO0mtbVxefa7UzuUi7FrAn9ctWsS5KtqYpktsClGE&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCfyMeyTNubX5U3zhsz_c_Nnc-hx-_3l910sTGuCs4A&s"
+},
+
+{
+"title":
+"DevFest Garoua 2025: Ignite Innovation (Stimuler l'innovation)",
+"date":
+{
+"start_date":
+"Nov 29",
+"when":
+"Sat, Nov 29, 9 AM – 7 PM"
+},
+"address":
+[
+"Alliance Française de Garoua, Rue du Mgr Yves Plumey",
+"Garoua, Cameroon"
+],
+"link":
+"https://gdg.community.dev/events/details/google-gdg-garoua-presents-devfest-garoua-2025-ignite-innovation-stimuler-linnovation/",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=nFkC2v4jsiwMc62fxdbMoEuMc5H1I_uVfFiSaksi7T28cVntZKcaofnuKWnVuXwJ2Ke3ptd65apBlXUcyiFR5GvAPnF1fQKFY1Y_RfgKg7gsv9t-5HE",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x10fcc849cc689747:0x3a6294f51bcbd680?sa=X&ved=2ahUKEwjPtuW1r7qPAxXzxQIHHUqaHc8Q9eIBegQIAxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x10fcc849cc689747%3A0x3a6294f51bcbd680&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+Garoua&type=place"
+},
+"venue":
+{
+"name":
+"Alliance Française de Garoua",
+"rating":
+4.2,
+"reviews":
+201,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Alliance+Fran%C3%A7aise+de+Garoua&ludocid=4207088782371706496&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://www.google.com/maps/vt/data=nFkC2v4jsiwMc62fxdbMoEuMc5H1I_uVfFiSaksi7T28cVntZKcaofnuKWnVuXwJ2Ke3ptd65apBlXUcyiFR5GvAPnF1fQKFY1Y_RfgKg7gsv9t-5HE"
+},
+
+{
+"title":
+"Mon jour",
+"date":
+{
+"start_date":
+"Oct 22",
+"when":
+"Wed, Oct 22, 8 AM"
+},
+"address":
+[
+"Sous-manguier Junction - CAMLi pizza",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://m.facebook.com/events/660074426519629/?acontext=%7B%22action_history%22%3A%22null%22%7D&ref_source=newsfeed&ref_mechanism=feed_attachment",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=RCCnQlEYJ9RJghod1h91amLK9iP1eoOX428quA_o2VGXHJvff3VON0_eYYpplwNyiFT0yTZ9P8oQyU_gCSrYmuVQi5LR6GBf2EIRx9Astoep8uLVb0c",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bc516f2cc69d3:0x92418939e9f32a1a?sa=X&ved=2ahUKEwiq2_6sqLqPAxWQumMGHa1zAFIQ9eIBegQIIxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bc516f2cc69d3%3A0x92418939e9f32a1a&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+yaounde&type=place"
+},
+"description":
+"Et si c’était toi?",
+"ticket_info":
+[
+{
+"source":
+"Facebook",
+"link":
+"https://m.facebook.com/events/660074426519629/?acontext=%7B%22action_history%22%3A%22null%22%7D&ref_source=newsfeed&ref_mechanism=feed_attachment",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Sous-manguier Junction - CAMLi pizza",
+"rating":
+3.2,
+"reviews":
+585,
+"link":
+"https://www.google.com/search?sca_esv=7fc613d9cd9ef286&hl=en&gl=us&q=Sous-manguier+Junction+-+CAMLi+pizza&ludocid=10538855484854839834&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://www.google.com/maps/vt/data=RCCnQlEYJ9RJghod1h91amLK9iP1eoOX428quA_o2VGXHJvff3VON0_eYYpplwNyiFT0yTZ9P8oQyU_gCSrYmuVQi5LR6GBf2EIRx9Astoep8uLVb0c"
+},
+
+{
+"title":
+"Festival Pousse Pions 2025",
+"date":
+{
+"start_date":
+"Nov 20",
+"when":
+"Thu, Nov 20 – Sat, Nov 22"
+},
+"address":
+[
+"Of Studies Center Nolanga, Joseph Tchooungui Akoa",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://subverti.com/en/maps/festivals/pousse-pions-yaounde/",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=YwKCngeYgbN2mfxKeS7o6j3IcO-33M13S6kq0qMX3lQFc5-eficixXZmrJFpmR09p2vJXaoQ_sxNEcB_ljmUXuJTquXVfFNBfr9A609oFVPIJBs--Cc",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcfbd99bd87bf:0x171503179929fc62?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQICxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcfbd99bd87bf%3A0x171503179929fc62&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Festival Pousse Pions is a board game festival in Yaoundé.",
+"ticket_info":
+[
+{
+"source":
+"Subverti",
+"link":
+"https://subverti.com/en/maps/festivals/pousse-pions-yaounde/",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Of Studies Center Nolanga",
+"rating":
+4.5,
+"reviews":
+37,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Of+Studies+Center+Nolanga&ludocid=1663239037272063074&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCUtUn27Atqo1-TITgmCPmbrihrFLhvzfiKoTU8ag&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCSMPj5HW9AUZSaqWjHhyQKWub1p_ThgdrqLnkF8xyQ&s=10"
+},
+{
+"title":
+"Live concert",
+"date":
+{
+"start_date":
+"Sep 8",
+"when":
+"Mon, Sep 8, 1 AM GMT+1"
+},
+"address":
+[
+"VG6C+M3H Yaoundé Cameroun",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://allevents.in/yaounde/live-concert/200028460612847",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=FE6SsxX3zSvQf1zHoGh8ph92QNbdatpBe1WJymqiOgiJaFppbw9zEKeOlMGFhPWr6MdKj9ZaLQFKtoNLITCpgWglCGLSgTuZ2zE6ni41VqNWRcPQjZI",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf003f862b41:0xc6e810a0f0041e0a?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIExAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf003f862b41%3A0xc6e810a0f0041e0a&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"🎷 THE WAIT IS OVER! 🎷 Join me, Tblazer, for a soul-lifting, spirit-filled evening of music and worship like never before! 🔥 This isn’t just a concert — it’s an encounter. ✨ Theme: Your Presence...",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/yaounde/live-concert/200028460612847",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Yaoundé Cameroun",
+"rating":
+5,
+"reviews":
+2,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Yaound%C3%A9+Cameroun&ludocid=14332724097514216970&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhxXfx_S3qJDT7kdYq9VIo8HUOOJZ2LzblZPWo5bPg3H1AqRH_xJZNlvo&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz1qoSItGGQ9Er_o2hMLpdI0iRxPEc7qLXxcs3bVLtW4w1sLLFb8LZvl6f0w&s=10"
+},
+{
+"title":
+"Le 1er Congrès de Medecine Interne Camerounaise",
+"date":
+{
+"start_date":
+"Oct 2",
+"when":
+"Thu, Oct 2, 8 AM – Sat, Oct 4, 8 AM GMT+1"
+},
+"address":
+[
+"Djeuga Palace, 1 Avenue Narvick",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://allevents.in/yaounde/le-1er-congr%C3%A8s-de-medecine-interne-camerounaise/200028505410040",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=Rvue2-8mu6SXhkWgnnRvVijMG05qjPnzlrtljZ2MQl4PtllOXeXm_tIBrUHByJcKPtfuOROsXNARAo1iJQvNZCboDwYS474NJnlAamAvDTTrgcjLmrs",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf822f76632f:0xb5334160f637d230?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIGxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf822f76632f%3A0xb5334160f637d230&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Lancement de la campagne digitale de communication pour le compte société Camerounaise de médecine interne. Le tout premier Congrès pointe à l'horizon du 2 au 4 Octobre 2025...",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/yaounde/le-1er-congr%C3%A8s-de-medecine-interne-camerounaise/200028505410040",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Djeuga Palace",
+"rating":
+3.9,
+"reviews":
+2159,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Djeuga+Palace&ludocid=13056851629380719152&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEJG6_51A7Aadg2yKtrv2DHI5nuxnmwGBHim5WI4B_1Gnf6VEmua_MGkA&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDXDhmNWJqWMuhTkRqEzMLMg8v_cd3cJGtd19mquz89V92TgHDRZH91aVO8w&s=10"
+},
+{
+"title":
+"Fine Line Talk Show PREMIERE WATCH PARTY",
+"date":
+{
+"start_date":
+"Oct 6",
+"when":
+"Mon, Oct 6, 12 AM GMT+1"
+},
+"address":
+[
+"5747+97Q Buea town",
+"Buea, Cameroon"
+],
+"link":
+"https://allevents.in/buea/fine-line-talk-show-premiere-watch-party/200028555966909",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=h9LR9johJo_s8DTIWVcFxj60qvvRTysmbm2nyrF16ufGJDKGEJk4UEBIBaI3aiFVjEmz5uDjfs7aFGKadAd9I9VhpnpRiW3GyWPmEGDeO8LRARkDq20",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x106133822134dc8f:0xdc122654f4b3d50c?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIIxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x106133822134dc8f%3A0xdc122654f4b3d50c&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"A talk show exploring the fine line between what we think we know and what's out there waiting to be understood.",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/org/mccoy-twap/26289556",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Buea town",
+"rating":
+4.3,
+"reviews":
+36,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Buea+town&ludocid=15857779384249472268&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU_GSX3tDrt_EGmd676pqUIJTRlZBl6KGAZVEvtvjEWo3rIAJsFWYCFfM&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYP7VQbSwaVhfpXFcqHesoyKosfsseIicDBgH8zWAvWRMuEkUPFNwWvYvsBQ&s=10"
+},
+{
+"title":
+"Professional training classes start",
+"date":
+{
+"start_date":
+"Oct 13",
+"when":
+"Mon, Oct 13, 8 AM GMT+1"
+},
+"address":
+[
+"2PR5+RFQ Transcam Douala - Kribi, Boulevard de L'Unite",
+"Douala, Cameroon"
+],
+"link":
+"https://allevents.in/douala/professional-training-classes-start/200028565892944",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=bzRZDwgf2Ch2_zN0TihqDNZNmZBjuzFWfq6IuULZNT00-xlSIaLKhrsmGUX0TaVt2eZcJFWeEOG9TFGnTxV3q5n4dDseVtvvX04_uXmyWP5eI0Iw5po",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x1061139a8453c5fb:0x7a64f12f449d4706?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIKxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x1061139a8453c5fb%3A0x7a64f12f449d4706&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Classes begin for the CQP and DQP students for the academic year 2025/2026 Also check out other Workshops in Douala .",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/douala/professional-training-classes-start/200028565892944",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Transcam Douala - Kribi",
+"rating":
+3.2,
+"reviews":
+225,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Transcam+Douala+-+Kribi&ludocid=8819439155615188742&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_YgzR8i6m-O5LdjHoD5W6hLg9yDIG6ywtY_w5KNB1Q3UmMIq5T7dWkvo&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjJTY9UbP2EEAyxkqlofPwf1rsN4_oxVxD1PM9pnpGCXl43FGfXgwH8Blwzg&s=10"
+},
+{
+"title":
+"LA NUIT DES CAVIARS BIO",
+"date":
+{
+"start_date":
+"Dec 6",
+"when":
+"Sat, Dec 6, 9 AM GMT+1"
+},
+"address":
+[
+"VG8C+V36 Centre International de L'artisanat",
+"Yaoundé, Cameroon"
+],
+"link":
+"https://allevents.in/yaounde/la-nuit-des-caviars-bio/200028089001415",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=Z0LP_Koxe_fz6H2Zf9fZJeEfrxIIO3FN1QG6DQsTtZMvZyZOhaH2rfilOeSD6AXCdeGQMV-4aK--WGKezzSUZZbX8oEDO1UvPjTqFHuHOzKEBGwGp78",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x108bcf81ea67213d:0x325b81c56b8e2463?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIMxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x108bcf81ea67213d%3A0x325b81c56b8e2463&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Elle-beauté situé à la Monte Anne Rouge (Centre International de l'Artisanat de Yaoundé) Centre International de l'Artisanat de Yaoundé, Avenue de l'Indépendance, Yaoundé, Cameroun, Yaounde, Cameroon",
+"ticket_info":
+[
+{
+"source":
+"AllEvents",
+"link":
+"https://allevents.in/yaounde/la-nuit-des-caviars-bio/200028089001415",
+"link_type":
+"more info"
+}
+],
+"venue":
+{
+"name":
+"Centre International de L'artisanat",
+"rating":
+4,
+"reviews":
+283,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=Centre+International+de+L%27artisanat&ludocid=3628636609690084451&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9rZos8u0wZ5kWi53pH4YVonE2JoH9cqWRvLGGKXQ&s",
+"image":
+"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStS_Y6DTqcHuXwSovptFLx_XSKMSN7BK046Kx6y3c_Pg&s=10"
+},
+{
+"title":
+"TOEIC® Listening and Reading test",
+"date":
+{
+"start_date":
+"Nov 21",
+"when":
+"Fri, Nov 21, 10:00 AM – 12:30 PM GMT+1"
+},
+"address":
+[
+"CFP Compass Institute, En face Eglise Catholique St Marc",
+"Douala, Cameroon"
+],
+"link":
+"https://www.etsglobal.org/cm/en/session/568372/candidate",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=9hobCKOo30FTFKe3_K-fnJzK3_EwNGqzWeKkMApetnxmwJU6Ur4T9pcGObcT6fJeAIp8Z4h7onRK1duaAFSKi7g0dWQFK3HhYkFN4uH5FAdhRDcWED4",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x10610d424d430f49:0x708221e2d71b769c?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIOxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x10610d424d430f49%3A0x708221e2d71b769c&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Please register to this session test: TOEIC® Listening and Reading test at Friday, November 21st, 2025 in Douala.",
+"ticket_info":
+[
+{
+"source":
+"Etsglobal.org",
+"link":
+"https://www.etsglobal.org/cm/en/session/568372/candidate",
+"link_type":
+"tickets"
+}
+],
+"venue":
+{
+"name":
+"CFP Compass Institute",
+"rating":
+5,
+"reviews":
+2,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=CFP+Compass+Institute&ludocid=8107079537375540892&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://www.google.com/maps/vt/data=9hobCKOo30FTFKe3_K-fnJzK3_EwNGqzWeKkMApetnxmwJU6Ur4T9pcGObcT6fJeAIp8Z4h7onRK1duaAFSKi7g0dWQFK3HhYkFN4uH5FAdhRDcWED4"
+},
+{
+"title":
+"TOEIC® Speaking and Writing tests",
+"date":
+{
+"start_date":
+"Sep 10",
+"when":
+"Wed, Sep 10, 2:30 – 4:25 PM GMT+1"
+},
+"address":
+[
+"3M4W+3J3 American Language Center",
+"Douala, Cameroon"
+],
+"link":
+"https://www.etsglobal.org/cm/en/session/561826/candidate",
+"event_location_map":
+{
+"image":
+"https://www.google.com/maps/vt/data=qF8yXJU6IKt1iY0oBwX9OdeiPGwpJD1VIccmS1I9tv0yGZv1b6JrqdP5cRjQEaDOcYr1lfbOtoxKisSYkiOrEPd_UfLzcJFuIU5orh9tBR5ba8jQ9NQ",
+"link":
+"https://www.google.com/maps/place//data=!4m2!3m1!1s0x1061125ec315a633:0x6a438d6d0768a4ce?sa=X&ved=2ahUKEwiO_vnx6LmPAxX1HNAFHXJEOtAQ9eIBegQIQxAA&hl=en&gl=us",
+"serpapi_link":
+"https://serpapi.com/search.json?data=%214m2%213m1%211s0x1061125ec315a633%3A0x6a438d6d0768a4ce&engine=google_maps&gl=us&google_domain=google.com&hl=en&q=Events+in+cameroon&type=place"
+},
+"description":
+"Please register to this session test: TOEIC® Speaking and Writing tests at Wednesday, September 10th, 2025 in Douala.",
+"ticket_info":
+[
+{
+"source":
+"Etsglobal.org",
+"link":
+"https://www.etsglobal.org/cm/en/session/561826/candidate",
+"link_type":
+"tickets"
+}
+],
+"venue":
+{
+"name":
+"American Language Center",
+"rating":
+3.9,
+"reviews":
+12,
+"link":
+"https://www.google.com/search?sca_esv=5aa2383a930ae4e1&gl=us&hl=en&q=American+Language+Center&ludocid=7657119290875225294&ibp=gwp%3B0,7"
+},
+"thumbnail":
+"https://www.google.com/maps/vt/data=qF8yXJU6IKt1iY0oBwX9OdeiPGwpJD1VIccmS1I9tv0yGZv1b6JrqdP5cRjQEaDOcYr1lfbOtoxKisSYkiOrEPd_UfLzcJFuIU5orh9tBR5ba8jQ9NQ"
+}
+]
+}
